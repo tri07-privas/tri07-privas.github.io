@@ -41,6 +41,13 @@ body {
   text-align: center;
 }
 
+.event-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto 0;
+}
+
 /* HEADER */
 
 .site-header {
