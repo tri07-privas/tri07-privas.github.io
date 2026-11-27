@@ -1,12 +1,8 @@
-/* CONTAINER */
-
 .container {
   max-width: 1100px;
   margin: auto;
   padding: 0 20px;
 }
-
-/* TITRES */
 
 .section-title {
   text-align: center;
@@ -27,10 +23,10 @@
 .card {
   flex: 1;
   text-align: center;
-  background: white;
+  background: var(--white);
   border-radius: 12px;
   padding: 30px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 25px rgba(var(--black-rgb), 0.08);
   border-top: 5px solid var(--primary-color);
   transition: transform 0.2s;
 }
@@ -47,7 +43,7 @@
   display: inline-block;
   padding: 14px 30px;
   background: var(--primary-color);
-  color: white;
+  color: var(--white);
   text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
@@ -55,7 +51,7 @@
 }
 
 .btn:hover {
-  background: #5e0a3c;
+  background: var(--primary-hover);
 }
 
 .grid {
@@ -81,10 +77,10 @@
 }
 
 .hero-overlay {
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(var(--black-rgb), 0.45);
   padding: 20px;
   text-align: center;
-  color: white;
+  color: var(--white);
   border-radius: 10px;
 }
 
@@ -98,8 +94,8 @@
 }
 
 .footer {
-  background: #111;
-  color: white;
+  background: var(--footer-background);
+  color: var(--white);
   padding: 20px 20px;
   text-align: center;
 }
@@ -119,7 +115,7 @@
 }
 
 .partner {
-  background: white;
+  background: var(--white);
   border-radius: 10px;
   padding: 15px;
   display: flex;
@@ -137,7 +133,7 @@
 
 .partner:hover {
   transform: translateY(-4px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 6px 20px rgba(var(--black-rgb), 0.3);
 }
 
 .footer-copy {
@@ -166,7 +162,7 @@
 }
 
 .info-box {
-  background: #fff6fb;
+  background: var(--surface-accent);
   border-left: 5px solid var(--primary-color);
   padding: 25px;
   border-radius: 6px;

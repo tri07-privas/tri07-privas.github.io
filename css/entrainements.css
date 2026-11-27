@@ -9,7 +9,7 @@
 }
 
 .training-block.alt {
-  background: #f6f6f6;
+  background: var(--gray-light);
 }
 
 /* GRID */
@@ -44,7 +44,7 @@
 }
 
 .planning {
-  background: #f7f7f7;
+  background: var(--gray-lighter);
   padding: 60px 20px;
 }
 

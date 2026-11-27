@@ -11,10 +11,10 @@
 }
 
 .team-card {
-  background: white;
+  background: var(--white);
   border-radius: 12px;
   padding: 20px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(var(--black-rgb), 0.1);
   transition: transform 0.2s;
 }
 
@@ -35,7 +35,7 @@
 }
 
 .role {
-  color: #730d4a;
+  color: var(--primary-color);
   font-weight: bold;
 }
 
@@ -48,14 +48,14 @@
 .club-lead {
   font-size: 1.3rem;
   font-weight: 500;
-  color: #730d4a;
+  color: var(--primary-color);
   margin-bottom: 25px;
 }
 
 .club-intro p {
   line-height: 1.7;
   margin-bottom: 15px;
-  color: #333;
+  color: var(--text-color);
 }
 
 .disciplines {
@@ -73,8 +73,8 @@
   text-align: center;
   padding: 30px;
   border-radius: 12px;
-  background: white;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background: var(--white);
+  box-shadow: 0 4px 12px rgba(var(--black-rgb), 0.08);
   transition: transform 0.2s;
 }
 
@@ -88,7 +88,7 @@
 }
 
 .discipline-card h3 {
-  color: #730d4a;
+  color: var(--primary-color);
   margin-bottom: 10px;
 }
 
@@ -140,5 +140,5 @@
 }
 .partenaire p {
   font-size: 0.95rem;
-  color: #444;
+  color: var(--text-strong);
 }
